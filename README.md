@@ -1,6 +1,6 @@
 # The One-Person AI Company Kit
 
-Join the waitlist: WAITLIST_URL
+Join the waitlist: https://github.com/360tft/one-person-ai-company-kit/issues/1
 
 A starter pack for a solo founder who runs several Claude Code sessions at once.
 It turns those sessions into a small, disciplined AI team.
@@ -52,4 +52,4 @@ After a week, read `skills/measure-and-refine/` and run the first weekly review.
 - Every decision names its evidence, or says it is a judgement call.
 - No session runs for hours unwatched.
 
-Join the waitlist: WAITLIST_URL
+Join the waitlist: https://github.com/360tft/one-person-ai-company-kit/issues/1
